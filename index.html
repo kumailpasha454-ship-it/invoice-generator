@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create, calculate, and manage professional invoices in one place.">
+    <title>Invoice Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="heading">
+          <h1>
+           Automated Invoice Generator
+            </h1>
+         <p>Create professional invoices and keep your billing organized.</p>
+         <button id="newInvoiceBtn">New Invoice</button>
+        </div>
+
+     <div class="text-1">
+        <main>
+           <form class="form-1" id="editor">
+              <h2>
+               Create Invoice
+              </h2>
+
+             <section id="invoicesection">
+               <div class="head-srch-bar">
+                <div class="form-2">
+                  <h3>
+                    Company Information
+                     </h3>
+                      <input id="companyname" placeholder="Company Name">
+                       <input id="companyemail" type="email" placeholder="Company Email">
+                        <textarea id="companyaddress" placeholder="Company Address">
+                     </textarea>
+                         </div>
+                        <div class="form-3">
+                            <h4>
+                                Customer Information
+                            </h4>
+                             <input id="customername" placeholder="Customer Name" required>
+                             <input id="customeremail" type="email" placeholder="Customer Email">
+                             <textarea id="customeraddress" placeholder="Customer Address">
+                             </textarea>
+                        </div>
+
+                        <div class="form-4">
+                            <label>Invoice Number
+                                <input id="invoiceNumber">
+                            </label>
+                             <label>Invoice Date
+                                <input id="invoiceDate" type="date">
+                           </label>
+                      </div>
+
+                         <div class="add-item">
+                            <h5>Invoice Items</h5>
+                           <button type="button" id="addItemBtn">+ Add Item</button>
+                         </div>                  
+                         
+                        <div class="form-5">
+                            <span>Product / Service</span>
+                            <span>Quantity</span>
+                            <span>Price</span>
+                            <span>Total</span>
+                            <span>Remove</span>
+                        </div>
+
+                        <div id="itemsContainer"></div>
+
+                        <div class="form-6">
+                            <label>Discount (%)
+                                <input id="discount" type="number" min="0" max="100" value="0">
+                            </label>
+                             <label>Tax (%)
+                                <input id="tax" type="number" min="0" max="100" value="0">
+                             </label>
+
+                                 <label>Currency
+                                    <select id="currency">
+                                       <option value="USD">USD</option>
+                                       <option value="PKR">PKR</option>
+                                       <option value="EUR">EUR</option>
+                                       <option value="GBP">GBP</option>
+                                     </select>
+                                   </label>
+                               </div>
+
+                               <div class="form-7">
+                                   <p>Subtotal: <strong id="subtotal">$0.00</strong></p>
+                                   <p>Discount: <strong id="discountAmount">$0.00</strong></p>
+                                   <p>Tax: <strong id="taxAmount">$0.00</strong></p>
+                                   <h2 class="bars">Grand Total: <strong id="grandTotal">$0.00</strong></h2>
+                                 </div>         
+                    
+
+                      
+                                <div class="form-8">
+                                  <label>Notes
+                                     <textarea id="notes" placeholder="Additional notes"></textarea>
+                                       </label>
+
+                                         <button type="submit" id="saveBtn">Save Invoice</button>
+                                         <button type="button" id="resetBtn">Clear Form</button>
+                                         <button type="button" id="printBtn">Print Invoice</button>
+
+                                         </div>
+                                          </div>
+                                        </section>
+                     
+                     <div class="form-9">
+                           <h6 class="heading-bar">Invoice History</h6>
+                             <input id="searchInput" placeholder="Search invoices...">
+                             <div id="invoiceHistory">
+                             </div>
+                     </div>
+                </form>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
